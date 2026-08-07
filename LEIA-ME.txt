@@ -1,0 +1,30 @@
+SITE DE ANIVERSÁRIO — LUCINEIDE
+
+COMO ABRIR NO VS CODE
+1. Extraia o arquivo ZIP.
+2. Abra a pasta "aniversario-lucineide" no VS Code.
+3. Abra o arquivo index.html no navegador ou use a extensão Live Server.
+
+COMO PUBLICAR NO GITHUB PAGES
+1. Crie um repositório no GitHub.
+2. Envie todo o conteúdo desta pasta para a raiz do repositório.
+3. Acesse Settings > Pages.
+4. Em Source, escolha "Deploy from a branch".
+5. Selecione a branch main e a pasta /(root), depois clique em Save.
+
+ARQUIVOS PRINCIPAIS
+- index.html: estrutura e textos do site.
+- style.css: cores, layout, animações e versão para celular.
+- script.js: slideshow automático e surpresa final.
+- memories/: fotografias usadas no site.
+
+MÚSICA E ABERTURA NO CELULAR
+- Ao abrir o site, aparece a tela "Abrir sua surpresa".
+- No primeiro toque, a música começa e as fotos passam automaticamente.
+- O botão no canto inferior permite pausar ou retomar a música.
+- A música usa o vídeo oficial incorporado, portanto o celular precisa estar conectado à internet.
+- O primeiro toque é necessário porque os navegadores de celular bloqueiam som automático antes
+  de qualquer interação da pessoa.
+
+HOMENAGEM
+Os textos foram escritos como uma surpresa do marido e dos filhos de Lucineide.

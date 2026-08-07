@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uma homenagem especial para Lucineide Soares Cardoso.">
+  <title>Feliz Aniversário, Lucineide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="welcome-overlay" id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+    <div class="welcome-glow" aria-hidden="true"></div>
+    <div class="welcome-card">
+      <span class="welcome-flower" aria-hidden="true">❦</span>
+      <p class="welcome-kicker">Preparamos algo especial para você</p>
+      <h1 id="welcome-title">Lucineide, esta<br><em>surpresa é sua.</em></h1>
+      <p>Coloque o som do celular ligado e toque no botão abaixo.</p>
+      <button class="open-experience" id="open-experience" type="button">
+        <span aria-hidden="true">♪</span> Abrir sua surpresa
+      </button>
+      <small>Com amor, do seu marido e dos seus filhos.</small>
+    </div>
+  </div>
+
+  <div id="music-player" class="music-player" aria-hidden="true"></div>
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="Pausar música" hidden>
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span id="music-label">Música tocando</span>
+  </button>
+
+  <nav class="nav" aria-label="Navegação principal">
+    <a class="monogram" href="#inicio" aria-label="Voltar ao início">LSC</a>
+    <div class="nav-links">
+      <a href="#historia">Sua história</a><a href="#memorias">Memórias</a><a href="#mensagem">Mensagem</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> Um dia para celebrar você</p>
+        <h1>Feliz aniversário,<br><em>Lucineide.</em></h1>
+        <p class="hero-intro">Hoje nós celebramos uma mulher de fé, força e amor — presença que acolhe, ensina e faz a vida de todos ao seu redor mais bonita.</p>
+        <a class="primary-button" href="#mensagem">Abrir esta homenagem <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-visual reveal delay-one">
+        <div class="hero-arch slideshow" aria-label="Apresentação automática das fotografias">
+          <img class="slide active" src="memories/04-sorriso.jpg" alt="Lucineide sorrindo">
+          <img class="slide" src="memories/02-juntos.jpg" alt="Lucineide e seu filho">
+          <img class="slide" src="memories/11-formatura.jpg" alt="Lucineide em uma formatura">
+          <img class="slide" src="memories/01-raizes.jpg" alt="Lucineide ao lado de seu pai">
+          <img class="slide" src="memories/03-educacao.jpg" alt="Lucineide com crianças">
+          <img class="slide" src="memories/07-alegria.jpg" alt="Lucineide em uma confraternização">
+          <img class="slide" src="memories/05-retrato.jpg" alt="Retrato de Lucineide em um momento especial">
+          <img class="slide" src="memories/10-conquista.jpg" alt="Lucineide celebrando uma conquista">
+          <img class="slide" src="memories/12-palavra.jpg" alt="Lucineide ministrando na igreja">
+          <img class="slide" src="memories/13-ensino.jpg" alt="Lucineide em atividade educativa">
+          <img class="slide" src="memories/06-familia.jpg" alt="Lucineide com a família">
+          <img class="slide" src="memories/08-ministerio.jpg" alt="Lucineide ensinando na igreja">
+          <img class="slide" src="memories/09-fe.jpg" alt="Lucineide em um momento de fé">
+          <button class="slide-control previous" type="button" aria-label="Foto anterior">‹</button>
+          <button class="slide-control next" type="button" aria-label="Próxima foto">›</button>
+          <div class="slide-progress" aria-hidden="true"><span></span></div>
+        </div>
+        <p class="hand-note">com todo o nosso amor</p>
+        <span class="botanical botanical-one" aria-hidden="true">❦</span><span class="botanical botanical-two" aria-hidden="true">❦</span>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-label="Dedicatória breve">
+      <p>“Algumas pessoas tornam o mundo mais bonito apenas por estarem nele.”</p><span>Para você, mãe</span>
+    </section>
+
+    <section class="story section" id="historia">
+      <div class="section-heading">
+        <p class="eyebrow"><span></span> A beleza da sua história</p><h2>Uma vida que<br><em>inspira.</em></h2>
+      </div>
+      <div class="virtues">
+        <article><span class="number">01</span><div class="line-icon" aria-hidden="true">✦</div><h3>Fé que sustenta</h3><p>Sua confiança em Deus nos ensina a seguir firmes, mesmo quando ainda não conseguimos enxergar todo o caminho.</p></article>
+        <article><span class="number">02</span><div class="line-icon" aria-hidden="true">♡</div><h3>Amor que acolhe</h3><p>Em cada cuidado, conselho e oração, existe um amor que transforma a nossa casa em lugar seguro.</p></article>
+        <article><span class="number">03</span><div class="line-icon" aria-hidden="true">☼</div><h3>Luz que ensina</h3><p>Seu jeito de servir, educar e compartilhar alegria deixa marcas bonitas nas crianças e em tantas vidas.</p></article>
+      </div>
+    </section>
+
+    <section class="feature-memory">
+      <div class="feature-photo"><img src="memories/11-formatura.jpg" alt="Lucineide e seu filho em uma formatura"></div>
+      <div class="feature-copy">
+        <p class="eyebrow light"><span></span> Em cada conquista</p><h2>Você sempre<br>esteve <em>presente.</em></h2>
+        <p>Celebrando cada passo, segurando a mão nos momentos difíceis e acreditando antes mesmo que os sonhos se tornassem realidade.</p>
+        <p class="signature">Obrigado por acreditar em mim.</p>
+      </div>
+    </section>
+
+    <section class="gallery section" id="memorias">
+      <div class="gallery-intro">
+        <div><p class="eyebrow"><span></span> Capítulos de uma vida linda</p><h2>Nossas<br><em>memórias.</em></h2></div>
+        <p>Momentos simples, grandes conquistas e lembranças que guardaremos para sempre no coração.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="portrait tall"><img src="memories/04-sorriso.jpg" alt="Lucineide sorrindo em uma celebração"></figure>
+        <figure class="portrait wide"><img src="memories/02-juntos.jpg" alt="Lucineide e seu filho em um dia ensolarado"></figure>
+        <figure class="portrait wide"><img src="memories/11-formatura.jpg" alt="Lucineide ao lado do filho em sua formatura"></figure>
+        <figure class="portrait tall"><img src="memories/01-raizes.jpg" alt="Lucineide ao lado de seu pai"></figure>
+        <figure class="portrait wide"><img src="memories/03-educacao.jpg" alt="Lucineide com uma turma de crianças"></figure>
+        <figure class="portrait wide"><img src="memories/07-alegria.jpg" alt="Lucineide sorrindo em uma confraternização"></figure>
+        <figure class="portrait wide"><img src="memories/05-retrato.jpg" alt="Retrato de Lucineide em um momento especial"></figure>
+        <figure class="portrait tall"><img src="memories/10-conquista.jpg" alt="Lucineide celebrando uma conquista acadêmica"></figure>
+        <figure class="portrait tall"><img src="memories/12-palavra.jpg" alt="Lucineide ministrando na igreja"></figure>
+        <figure class="portrait wide"><img src="memories/13-ensino.jpg" alt="Lucineide apresentando uma atividade educativa"></figure>
+        <figure class="portrait wide"><img src="memories/06-familia.jpg" alt="Lucineide com sua família em um momento de oração"></figure>
+        <figure class="portrait wide"><img src="memories/08-ministerio.jpg" alt="Lucineide ensinando em uma atividade da igreja"></figure>
+        <figure class="portrait wide"><img src="memories/09-fe.jpg" alt="Lucineide em um momento de fé"></figure>
+      </div>
+    </section>
+
+    <section class="music-section">
+      <div class="music-copy"><p class="eyebrow light"><span></span> Uma canção para este momento</p><div class="record" aria-hidden="true"><span>♪</span></div><h2>Além do que<br><em>sonhei.</em></h2><p>Luana Rodrigues</p></div>
+      <div class="song-dedication"><span aria-hidden="true">♡</span><p>Escolhemos esta canção para acompanhar cada lembrança desta homenagem.</p><strong>Do seu marido e dos seus filhos, para você.</strong></div>
+    </section>
+
+    <section class="letter section" id="mensagem">
+      <div class="letter-card">
+        <p class="eyebrow centered"><span></span> Uma mensagem do coração <span></span></p><h2>Para nossa mãe e esposa,</h2>
+        <div class="letter-text">
+          <p>Hoje nós celebramos não apenas o seu aniversário, mas a mulher extraordinária que você é. Sua fé, sua força e o seu amor são presentes de Deus para nossa família.</p>
+          <p>Obrigado por cada cuidado, cada conselho, cada oração e por permanecer ao nosso lado em todos os dias. Nossa família carrega muito de tudo o que você nos ensinou.</p>
+          <p>Que este novo ciclo seja cheio da presença de Deus, saúde, paz, alegria e sonhos realizados — muito além do que você sonhou.</p>
+        </div>
+        <p class="letter-signature">Nós te amamos.<br><strong>Feliz aniversário!</strong></p>
+        <button class="surprise-button" id="open-surprise">Clique para a surpresa final <span aria-hidden="true">♡</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer><span class="footer-flower" aria-hidden="true">❦</span><p>Feito especialmente para</p><h2>Lucineide Soares Cardoso</h2><p>Com amor, do seu marido e dos seus filhos.</p></footer>
+
+  <div class="surprise-overlay" id="surprise" role="dialog" aria-modal="true" aria-labelledby="surprise-title" hidden>
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+    <div class="surprise-card"><button class="close" id="close-surprise" aria-label="Fechar surpresa">×</button><span class="heart" aria-hidden="true">♡</span><p>Se pudéssemos escolher mil vezes,</p><h2 id="surprise-title">mil vezes escolheríamos você.</h2><p class="blessing">Como esposa, como mãe e como o coração da nossa família. Que Deus lhe conceda um novo ano tão lindo quanto o amor que você oferece ao mundo.</p><strong>Nós te amamos!</strong></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
